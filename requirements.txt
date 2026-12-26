@@ -1,0 +1,10 @@
+numpy
+pandas
+opencv-python
+streamlit
+matplotlib
+seaborn
+scikit-learn
+tensorflow>=2.11.0
+# Needs an NVIDIA graphics card with CUDA 12. For another CUDA version, see https://docs.cupy.dev
+cupy-cuda12x
