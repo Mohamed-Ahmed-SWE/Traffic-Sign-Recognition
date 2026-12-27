@@ -8,9 +8,17 @@ This project implements a complete end-to-end Computer Vision pipeline for class
 
 ### Demo video
 
-<!-- PUT THE VIDEO LINK HERE -->
+
+
+https://github.com/user-attachments/assets/151bc9c6-12df-446e-a120-3d585a11272f
+
+
 
 [Watch the demo](docs/demo.mp4) (35 seconds, computer voice and captions).
+
+### Team
+
+Mohamed Ahmed, Fady Mahrous and Ahmed Abdelaziz.
 
 ### What was done
 1.  **Preprocessing:** the images are resized, cleaned and scaled before training.
